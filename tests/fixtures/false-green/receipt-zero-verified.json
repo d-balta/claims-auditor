@@ -1,0 +1,13 @@
+{
+  "_note": "An INERT gate receipt: exit 0 but claims_verified=0 and faithful_claims=0. It painted the pipeline green without comparing a single claim against reality. The false-green detector must reject it (pipeline-green != guard-executed).",
+  "gate": "drift-gate",
+  "snapshot_date": "2026-07-14",
+  "head_sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+  "claims_verified": 0,
+  "faithful_claims": 0,
+  "gated_out": [],
+  "exit": 0,
+  "error_class": null,
+  "first_error": null,
+  "ran_at": "2026-07-14T00:00:00+00:00"
+}

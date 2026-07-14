@@ -1,0 +1,64 @@
+{
+  "description": "Bindings from public claim ids to metric keys for the synthetic 'widget-tally' repo. framing '{value}' is substituted from the snapshot at render time; no figure is hand-typed. public_safe:false claims are withheld into gated_out.",
+  "claims": [
+    {
+      "id": "commits",
+      "metric_key": "scale.commits",
+      "label": "Commits",
+      "unit": "count",
+      "framing": "{value} commits",
+      "public_safe": true
+    },
+    {
+      "id": "modules",
+      "metric_key": "scale.modules",
+      "label": "Modules",
+      "unit": "count",
+      "framing": "{value} modules",
+      "public_safe": true
+    },
+    {
+      "id": "coverage",
+      "metric_key": "quality.coverage_pct",
+      "label": "Line coverage",
+      "unit": "percent",
+      "framing": "{value}% line coverage",
+      "public_safe": true
+    },
+    {
+      "id": "test_files",
+      "metric_key": "quality.test_files",
+      "label": "Test files",
+      "unit": "count",
+      "framing": "{value} test files",
+      "public_safe": true
+    },
+    {
+      "id": "decisions",
+      "metric_key": "governance.decision_records",
+      "label": "Decision records",
+      "unit": "count",
+      "framing": "{value} decision records",
+      "public_safe": true
+    },
+    {
+      "id": "author_share",
+      "metric_key": "contributors.top1_share_pct",
+      "label": "Lead-author share",
+      "unit": "percent",
+      "framing": "lead author authored {value}% of commits",
+      "public_safe": true,
+      "context_only": true
+    },
+    {
+      "id": "peer_rank",
+      "kind": "comparison",
+      "source": "external_comparison",
+      "unit": "label",
+      "value": "above field median",
+      "framing": "above field median",
+      "public_safe": false,
+      "gate": "external_sign_off"
+    }
+  ]
+}

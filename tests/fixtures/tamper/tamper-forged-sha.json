@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-07-14T12:54:21.394295+00:00",
+  "source": {
+    "snapshot_date": "2026-07-14",
+    "head_sha": "9999999999999999999999999999999999999999"
+  },
+  "tier_default": "public",
+  "gated_out": [
+    "peer_rank"
+  ],
+  "claims": [
+    {
+      "id": "commits",
+      "metric_key": "scale.commits",
+      "kind": "metric",
+      "value": 128,
+      "unit": "count",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "KEEP",
+      "caveat": "Raw activity count is honest at any scale.",
+      "context_only": false,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "128 commits"
+    },
+    {
+      "id": "modules",
+      "metric_key": "scale.modules",
+      "kind": "metric",
+      "value": 7,
+      "unit": "count",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "KEEP",
+      "caveat": "Structural size, honest to surface.",
+      "context_only": false,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "7 modules"
+    },
+    {
+      "id": "coverage",
+      "metric_key": "quality.coverage_pct",
+      "kind": "metric",
+      "value": 84.2,
+      "unit": "percent",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "KEEP",
+      "caveat": "Line coverage is a bounded quality signal.",
+      "context_only": false,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "84.2% line coverage"
+    },
+    {
+      "id": "test_files",
+      "metric_key": "quality.test_files",
+      "kind": "metric",
+      "value": 19,
+      "unit": "count",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "KEEP",
+      "caveat": "Count of test files, honest.",
+      "context_only": false,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "19 test files"
+    },
+    {
+      "id": "decisions",
+      "metric_key": "governance.decision_records",
+      "kind": "metric",
+      "value": 5,
+      "unit": "count",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "KEEP",
+      "caveat": "Number of recorded decisions.",
+      "context_only": false,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "5 decision records"
+    },
+    {
+      "id": "author_share",
+      "metric_key": "contributors.top1_share_pct",
+      "kind": "metric",
+      "value": 96.4,
+      "unit": "percent",
+      "as_of": "2026-07-14",
+      "head_sha": "9999999999999999999999999999999999999999",
+      "tier": "public",
+      "verdict": "CONTEXT",
+      "caveat": "Author concentration is an artefact of a single operator doing the work; may be disclosed as context only, never surfaced as a health headline.",
+      "context_only": true,
+      "bounded_pct": true,
+      "gate": null,
+      "text": "lead author authored 96.4% of commits"
+    }
+  ],
+  "_tamper_note": "source.head_sha rewritten to a sha that is NOT the cited snapshot's; drift-gate + check-claims must go RED"
+}

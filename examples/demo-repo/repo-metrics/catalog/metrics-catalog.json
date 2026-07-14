@@ -1,0 +1,49 @@
+{
+  "catalog_version": 1,
+  "description": "Per-metric applicability verdicts for the synthetic 'widget-tally' repo. Verdicts: KEEP (surface freely), DEFER (delivery metric under the false-green shadow, never surface as health), DROP-HERE (retired/degenerate, never surface), CONTEXT (author-coupled, surface only as disclosed context).",
+  "metrics": [
+    {
+      "key": "scale.commits",
+      "dimension": "scale",
+      "applicability": { "verdict": "KEEP", "rationale": "Raw activity count is honest at any scale." }
+    },
+    {
+      "key": "scale.modules",
+      "dimension": "scale",
+      "applicability": { "verdict": "KEEP", "rationale": "Structural size, honest to surface." }
+    },
+    {
+      "key": "scale.retired_metric",
+      "dimension": "scale",
+      "applicability": { "verdict": "DROP-HERE", "rationale": "Retired proxy metric; kept in the snapshot for continuity but must never be surfaced as a claim." }
+    },
+    {
+      "key": "quality.coverage_pct",
+      "dimension": "quality",
+      "bounded_pct": true,
+      "applicability": { "verdict": "KEEP", "rationale": "Line coverage is a bounded quality signal." }
+    },
+    {
+      "key": "quality.test_files",
+      "dimension": "quality",
+      "applicability": { "verdict": "KEEP", "rationale": "Count of test files, honest." }
+    },
+    {
+      "key": "governance.decision_records",
+      "dimension": "governance",
+      "applicability": { "verdict": "KEEP", "rationale": "Number of recorded decisions." }
+    },
+    {
+      "key": "delivery.deploy_success_pct",
+      "dimension": "delivery",
+      "bounded_pct": true,
+      "applicability": { "verdict": "DEFER", "rationale": "Delivery-dimension metric under the false-green shadow: a green deploy percentage can mask a broken artefact, so it must never be surfaced as a health claim in this context." }
+    },
+    {
+      "key": "contributors.top1_share_pct",
+      "dimension": "contributors",
+      "bounded_pct": true,
+      "applicability": { "verdict": "CONTEXT", "condition": "single_operator", "rationale": "Author concentration is an artefact of a single operator doing the work; may be disclosed as context only, never surfaced as a health headline." }
+    }
+  ]
+}

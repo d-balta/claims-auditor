@@ -1,0 +1,15 @@
+# Ephemeral gate execution receipt — regenerated on every `check` / `drift-gate` run.
+# The committed evidence pack (generated/evidence.json) IS tracked; the receipt is not.
+**/generated/gate-receipt.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
