@@ -2,13 +2,13 @@
 
 # claims-auditor
 
-A generic, fail-closed **honesty gate for the claims a repository makes about
-itself**. It ties every public figure — "N commits", "X% coverage", "K decision
+A generic, fail-closed **gate for the claims a repository makes about
+itself**. It ties a public figure — "N commits", "X% coverage", "K decision
 records" — back to a dated, sha-pinned measurement and fails the build when the
 committed artefact does not faithfully match that measurement, surfaces a
 degenerate metric as health, or cannot prove it actually ran.
 
-> **Honest scope.** This is an n=1, from-scratch reference implementation, seeded
+> **Scope.** This is an n=1, from-scratch reference implementation, seeded
 > on **2026-07-14**. It is a *method*, not a track record. The bundled demo
 > dataset is entirely **synthetic** (an invented toy repo, `widget-tally`); every
 > figure in it is made up and unrelated to any real project. No multi-week history
